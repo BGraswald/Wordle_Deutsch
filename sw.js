@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wordle-de-v18';
+const CACHE_NAME = 'wordle-de-v19';
 const ASSETS = [
   './',
   './index.html',
